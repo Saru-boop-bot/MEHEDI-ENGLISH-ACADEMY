@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>MEHEDI English Academy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Hind+Siliguri:wght@400;600&display=swap">
+<style>
+:root{--bg:#f3f6fb;--card:#fff;--fg:#14213d;--mute:#52607a;--accent:#1f4fd1;--on:#fff;--mark:#ffe08a;--line:#d5deee}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1526;--card:#172139;--fg:#eaf0ff;--mute:#a9b6d3;--accent:#8aabff;--on:#0e1526;--mark:#6b5310;--line:#2b3857;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1526;--card:#172139;--fg:#eaf0ff;--mute:#a9b6d3;--accent:#8aabff;--on:#0e1526;--mark:#6b5310;--line:#2b3857;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.7 "Hind Siliguri",sans-serif}
+main{max-width:860px;margin:auto;padding-block:24px 48px;padding-left:16px;padding-right:16px}
+h1,h2,h3{font-family:Fraunces,"Hind Siliguri",serif;line-height:1.25;margin:0 0 12px;text-wrap:balance}
+h1{font-size:clamp(2rem,8vw,3.6rem);overflow-wrap:anywhere} h1 span{background:linear-gradient(transparent 62%,var(--mark) 62%)}
+section{margin-top:48px}
+.btn{display:inline-block;background:var(--accent);color:var(--on);padding:10px 22px;border:0;border-radius:6px;font:600 1rem "Hind Siliguri",sans-serif;text-decoration:none;cursor:pointer}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+article,form{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+dl div{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:6px;margin-top:6px} dd{margin:0;font-weight:600} dt,.note{color:var(--mute)}
+.scroll{overflow-x:auto} table{width:100%;border-collapse:collapse} td,th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+form{display:grid;gap:12px} input,select,textarea{width:100%;box-sizing:border-box;padding:10px;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px}
+</style>
+</head>
+<body>
+<main>
+<header><p class="note">অনলাইন ইংলিশ ক্লাস</p><h1>MEHEDI <span>English</span> Academy</h1>
+<p>ঘরে বসে লাইভ ক্লাসে ইংরেজি শিখুন, সহজ বাংলায় বুঝে।</p><a class="btn" href="#join">ভর্তি হতে চাই</a>
+<p class="note">কোর্স, ফি, সময়সূচি ও যোগাযোগের তথ্য এখন নমুনা হিসেবে দেওয়া আছে।</p></header>
+<section><h2>আমাদের কোর্স</h2><div class="grid"><article><h3>Spoken English</h3><p>নতুনদের জন্য কথা বলার অভ্যাস, উচ্চারণ ও দৈনন্দিন কথোপকথন।</p><dl><div><dt>মেয়াদ</dt><dd>৩ মাস</dd></div><div><dt>মাসিক ফি</dt><dd>৳৮০০</dd></div></dl></article><article><h3>English Grammar</h3><p>Tense থেকে Narration পর্যন্ত সহজ নিয়মে, প্রচুর অনুশীলনসহ।</p><dl><div><dt>মেয়াদ</dt><dd>৪ মাস</dd></div><div><dt>মাসিক ফি</dt><dd>৳৬০০</dd></div></dl></article><article><h3>SSC ও HSC English</h3><p>1st ও 2nd Paper, Writing অংশ এবং মডেল টেস্ট।</p><dl><div><dt>মেয়াদ</dt><dd>৬ মাস</dd></div><div><dt>মাসিক ফি</dt><dd>৳৭০০</dd></div></dl></article></div></section>
+<section><h2>ক্লাসের সময়সূচি (নমুনা)</h2><div class="scroll"><table><tr><th>কোর্স</th><th>দিন</th><th>সময়</th></tr>
+<tr><td>Spoken English</td><td>শনি, সোম, বুধ</td><td>রাত ৮টা</td></tr><tr><td>English Grammar</td><td>রবি, মঙ্গল</td><td>রাত ৯টা</td></tr><tr><td>SSC ও HSC English</td><td>শুক্র, বৃহস্পতি</td><td>সন্ধ্যা ৭টা</td></tr></table></div></section>
+<section id="join"><h2>ভর্তি ফর্ম</h2><form id="f">
+<label>তোমার নাম<input id="n" required></label><label>মোবাইল নম্বর<input id="p" type="tel" required></label><label>কোর্স<select id="c"><option>Spoken English</option><option>English Grammar</option><option>SSC ও HSC English</option></select></label>
+<button class="btn">ভর্তির মেসেজ তৈরি করো</button><textarea id="o" rows="4" readonly hidden aria-label="ভর্তির মেসেজ"></textarea>
+<p class="note" id="s">মেসেজটি কপি করে নিচের WhatsApp নম্বরে পাঠাতে হবে।</p></form></section>
+<section><h2>যোগাযোগ</h2><p>WhatsApp: 01XXX-XXXXXX (নমুনা)<br>ক্লাস হবে: Google Meet</p></section>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+$('f').addEventListener('submit',e=>{e.preventDefault();const o=$('o');o.value=`আমি ভর্তি হতে চাই।\nনাম: ${$('n').value}\nমোবাইল: ${$('p').value}\nকোর্স: ${$('c').value}`;o.hidden=false;
+const sel=()=>{o.select();$('s').textContent='মেসেজটি সিলেক্ট করা হয়েছে, কপি করে WhatsApp-এ পাঠাও।'};
+navigator.clipboard?navigator.clipboard.writeText(o.value).then(()=>$('s').textContent='কপি হয়েছে। এবার WhatsApp-এ পাঠাও।',sel):sel()});
+</script>
+</body>
+</html>
